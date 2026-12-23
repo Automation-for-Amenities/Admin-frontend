@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme inline {
+  --color-background:#080E1D; --color-foreground:#F5F6FA;
+  --color-primary:#D6AD55; --color-primary-light:#F5D78E; --color-primary-foreground:#111827;
+  --color-card:rgba(17,27,47,.82); --color-border:rgba(214,173,85,.25);
+  --color-muted-foreground:#9BA8BD; --color-destructive:#FF9292; --color-success:#6CE2A4;
+  --font-sans:"Inter",sans-serif;
+}
+body { min-height:100vh; color:var(--color-foreground); font-family:var(--font-sans);
+  background:radial-gradient(ellipse at top left,#192747,transparent 55%) fixed,linear-gradient(135deg,#050914,#101A30,#070B17) fixed,#080E1D; }
